@@ -28,3 +28,40 @@ num.append("azom")
 print(num)
 num.insert(4,"akib")
 print(num)
+
+#New Example with remove
+
+fruits =["apple","bannana","orrange", "mango"]
+print(fruits)
+print(fruits[3])
+fruits[3] = "azom"
+print(fruits)
+fruits.append("jitu")
+print(fruits)
+fruits.insert(1,"mahfuz")
+print(fruits)
+fruits.remove("azom")
+print(fruits)
+fruits.pop(0)
+print(fruits)
+fruits.pop()
+print(fruits)
+del fruits[2]
+print(fruits)
+fruits.clear()
+print(fruits)
+
+#Another Example of remove
+
+sports = ["cricket","football","tennis","hockey" ]
+
+print(sports)
+
+sports.remove("football")
+print(sports)
+sports.pop(1)
+print(sports)
+del sports[1]
+print(sports)
+sports.clear()
+print(sports)
